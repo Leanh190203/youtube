@@ -1,0 +1,38 @@
+.render-section {
+  background-color: #1a2332;
+  border: 1px solid #2d3b4e;
+  border-radius: 12px;
+  padding: 24px;
+  
+  /* Thay đổi ở đây để to bằng Download/Upload */
+  width: 100%; 
+  max-width: 1200px; /* Chỉnh thông số này bằng với khối Download của bạn */
+  
+  margin: 20px auto; /* Căn giữa màn hình */
+  box-sizing: border-box;
+}
+
+.section-title {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+  padding-left: 12px;
+  border-left: 4px solid #00aaff;
+  line-height: 1;
+}
+
+.section-content {
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  padding: 30px; /* Tăng padding để không gian rộng rãi hơn */
+}
+
+.toggle-group {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  /* Nếu bạn muốn 2 nút nằm cạnh nhau khi màn hình to, 
+     có thể dùng flex-direction: row; gap: 50px; */
+}
